@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mythili K's responsive student portfolio">
+  <title>Mythili K | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Mythili<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">🌙 Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">STUDENT • WEB DEVELOPMENT</p>
+        <h1>Hello, I'm <span>Mythili K</span></h1>
+        <p class="hero-text">A Computer Science and Engineering student learning to build useful, responsive and user-friendly web experiences.</p>
+        <a class="primary-btn" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-circle">MK</div></div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2>
+      <p class="section-text">I am a second-year B.E. Computer Science and Engineering student. I enjoy learning programming, exploring web technologies and improving my problem-solving skills through practical projects.</p>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2>My Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-card">HTML</div><div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div><div class="skill-card">C Programming</div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">SOME OF MY WORK</p><h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card"><span class="project-number">01</span><h3>Personal Portfolio</h3><p>A responsive portfolio website created using HTML, CSS and JavaScript.</p></article>
+        <article class="project-card"><span class="project-number">02</span><h3>Learning Projects</h3><p>Small practice projects developed while learning programming concepts.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2>
+      <p class="section-text">Use the form below to test the JavaScript email validation.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        <button class="primary-btn" type="submit">Validate form</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 Mythili K. Built with HTML, CSS and JavaScript.</p></footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
